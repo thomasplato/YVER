@@ -1,0 +1,66 @@
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[danish]{babel}
+\usepackage{amsmath, amssymb}
+\usepackage{siunitx}
+\sisetup{locale=DE,detect-all}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\usepackage{caption}
+\captionsetup{labelfont=bf}
+\usepackage{numprint}
+\npthousandsep{.}
+
+\setlength{\parskip}{0.6em}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+\section*{Opgave 1 — Boksplot for mælkeydelse (morgen versus aften)}
+
+Ved mælkeproduktion er det vigtigt at have informationer om, hvor meget mælk koen yder (giver) pr. malkning. Det er også vigtigt, hvor fed mælken er, og om der er forskel på morgen- og aftenmalkning.
+
+Vi kigger her på et stort, dansk datasæt kaldet ’milkman’. Det indeholder 161836 rækker og 12 variable (bl.a. malkningstid (morgen/aften), mælkemængde i kg pr. malkning samt fedt-, protein- og laktoseprocent i mælken). Datasættet omfatter 222 køer, der er målt adskillige gange.
+
+
+Her ser du boksplot for mælkeydelse ved henholdsvis morgen og aftenmalkning:
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=1.0\textwidth]{fig/m_ydelse_opg1.png}
+  \caption{Mælkeydelse pr. malkning (kg): morgen versus aften.}
+\end{figure}
+
+\section*{Opgave}
+Brug boksplottene til at beskrive forskelle i mælkemængde ved morgen- og aftenmalkning. Begreber som nedre kvartil, median eller øvre kvartil skal indgå i din forklaring.
+
+\vspace*{10\baselineskip}
+
+\textbf{Kilde:} \href{https://cran.r-project.org/package=doBy}{CRAN: doBy-pakken (datasæt \texttt{milkman})}.
+
+\newpage
+
+\textbf{Lærerens løsningsnoter:}
+\begin{itemize}
+  \item \textbf{Morgen (n=80061):}
+    \begin{itemize}
+    
+      \item Kvartilsæt: min=0,038, Q1=9,872, median=12,278, 
+      Q3=14,825, max=33,326
+      \item KB = Q3$-$Q1 = 14,825$-$9,872 kg = 4,953 kg
+    \end{itemize}
+  \item \textbf{Aften (n=80675):}
+    \begin{itemize}
+      \item Kvartilsæt: min=0,022, Q1=6,088, median=7.807, Q3=9.760, max=23,923
+      \item KB = Q3$-$Q1 = 9,760$-$6,088{} kg = 3,672 kg
+    \end{itemize}
+  
+\end{itemize}
+
+\textbf{Kilde:} \href{https://cran.r-project.org/package=doBy}{CRAN: doBy-pakken (datasæt \texttt{milkman})}.
+
+\end{document}

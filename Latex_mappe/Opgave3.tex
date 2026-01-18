@@ -1,0 +1,76 @@
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[danish]{babel}
+\usepackage{amsmath, amssymb}
+\usepackage{siunitx}
+\sisetup{locale=DE,detect-all}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\usepackage{caption}
+\captionsetup{labelfont=bf}
+\usepackage{numprint}
+\npthousandsep{.}
+
+\setlength{\parskip}{0.6em}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+\section*{Opgave 3 — Boksplot for mælkeydelse (3 racer)}
+
+Ved mælkeproduktion er det vigtigt at have informationer om, hvor meget mælk koen yder (giver) pr. malkning. Det er også vigtigt, hvor fed mælken er, og om der er forskel på morgen- og aftenmalkning.
+
+Vi kigger her på et stort, dansk datasæt kaldet ’milkman’. Det indeholder 161836 rækker og 12 variable (bl.a. malkningstid (morgen/aften), mælkemængde i kg pr. malkning samt fedt-, protein- og laktoseprocent i mælken). Datasættet omfatter 222 køer, der er målt adskillige gange. Data er fordelt på tre racer:  \textit{ Rød Dansk Malkerace (RDM)}, \textit{Holstein} og \textit{Jersey}.
+Vi undersøger mælkeydelse pr. malkning på tværs af disse tre racer.
+
+Der oplyses følgende om kvartilsættet for mælkeydelsen for RDM (kg):\\*[\parskip]
+minimum=0,022, nedre kvartil=7,193, median=9,591, øvre kvartil 12,296, maksimum=33,326.
+
+Der oplyses følgende om kvartilsættet for mælkeydelsen for Holstein (kg):\\*[\parskip]
+minimum=0,038, nedre kvartil=9,089, median=11,761, øvre kvartil 14,819, maksimum=32,837.
+
+Der oplyses følgende om kvartilsættet for mælkeydelsen for Jersey (kg):\\*[\parskip]
+minimum=0,138 nedre kvartil=6,098, median=8,016, øvre kvartil=10,492, maksimum=24,270.
+
+\section*{Opgave}
+a) Tegn et boksplot for mælkeydelsen for RDM, tilføj et boksplot for mælkeydelsen for Holstein, og et boksplot for mælkeydelsen for Jersey.
+
+b) Brug boksplottene til at forklare, om der er niveauforskelle i mælkeydelse mellem RDM, Holstein og Jersey. Begreber som nedre kvartil, median eller øvre kvartil skal indgå i din forklaring.
+
+\vspace*{5\baselineskip}
+
+\textbf{Kilde:} \href{https://cran.r-project.org/package=doBy}{CRAN: doBy-pakken (datasæt \texttt{milkman})}.
+\newpage
+
+\textbf{Lærerens løsningsnoter:}
+\begin{itemize}
+  \item \textbf{RDM (n=53438):}
+    \begin{itemize}
+      \item Kvartilsæt: min=0,022, Q1=7,193, median=9,591, Q3=12,296, max=33,326
+      \item KB = Q3$-$Q1 = 12,296-7,193 = 5,103
+    \end{itemize}
+  \item \textbf{Holstein (n=58617):}
+    \begin{itemize}
+      \item Kvartilsæt: min=0,038, Q1=9,089, median=11,761, Q3=14,819, max=32,837
+      \item KB = Q3$-$Q1 = 14,819-9,089 = 5,730
+    \end{itemize}
+  \item \textbf{Jersey (n=48681):}
+    \begin{itemize}
+      \item Kvartilsæt: min=0,0138, Q1=6,098, median=8,016, Q3=10,492, max=24,270
+      \item KB = Q3$-$Q1 = 10,492-6,098 = 4,394
+    \end{itemize}
+  \item \textbf{Sammenligning:}
+    \begin{itemize}
+      \item Niveauforskelle: Rangér racerne efter median-mælkeydelse (Holstein: 11,761, RDM: 9,591, Jersey: 8,016)
+      \item Spredning: Sammenlign KB-værdier (Holstein: 5,730, RDM: 5,103, Jersey: 4,394)
+      
+    \end{itemize}
+\end{itemize}
+
+\textbf{Kilde:} \href{https://cran.r-project.org/package=doBy}{CRAN: doBy-pakken (datasæt \texttt{milkman})}.
+
+\end{document}

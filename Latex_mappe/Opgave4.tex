@@ -1,0 +1,67 @@
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[danish]{babel}
+\usepackage{amsmath, amssymb}
+\usepackage{siunitx}
+\sisetup{locale=DE,detect-all}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\usepackage{caption}
+\captionsetup{labelfont=bf}
+\usepackage{numprint}
+\npthousandsep{.}
+
+\setlength{\parskip}{0.6em}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+\section*{Opgave 4 — Mælkeydelse og fedtprocent (morgen versus aften)}
+
+Ved mælkeproduktion er det vigtigt at have informationer om, hvor meget mælk koen yder (giver) pr. malkning. Det er også vigtigt, hvor fed mælken er, og om der er forskel på morgen- og aftenmalkning.
+
+Vi kigger her på et stort datasæt kaldet ’milkman’. Det indeholder 161836 rækker og 12 variable (bl.a. malkningstid (morgen/aften), mælkemængde i kg pr. malkning samt fedt-, protein- og laktoseprocent i mælken). Datasættet omfatter 222 køer, der er målt adskillige gange.
+
+Nedenfor vises et diagram, hvor alle punkter fra datasættet $$(x,y) = (\text{mælkeydelse},\, \text{fedtprocent})$$ er indtegnet sådan, at morgenmalkning er markeret med blåt og aftenmalkningen er markeret med rødt.
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.9\textwidth]{fig/scatter_my_fatpct_ampm_alpha_v2.pdf}
+  \caption{Mælkeydelse og fedtprocent farvet efter malkningstid}
+\end{figure}
+
+Samme punkter kan også vises i to adskilte figurer: 
+
+\begin{figure}[h!]
+  \centering
+  \begin{minipage}{0.48\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{Mælkeydelse/Boksplotopgaver/milkman_boxplot_project/milkman_boxplot_overleaf 3/fig/facet_scatter_my_fatpct_morgen_v2.pdf}
+    \caption*{Morgen}
+  \end{minipage}\hfill
+  \begin{minipage}{0.48\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{Mælkeydelse/Boksplotopgaver/milkman_boxplot_project/milkman_boxplot_overleaf 3/fig/facet_scatter_my_fatpct_aften_v2.pdf}
+    \caption*{Aften}
+  \end{minipage}
+  \caption{Mælkeydelse og fedtprocent opdelt på malkningstid.}
+\end{figure}
+
+\newpage
+\section*{Opgave}
+En mælkeproducent vil gerne have høje mælkeydelser. Men fedtprocenten er også vigtig for mælkeproducenter, fordi den direkte påvirker mælkens pris – højere fedtindhold giver typisk højere afregning fra mejeriet.
+
+a) Brug Figur 1 og 2 til at overveje fordele og ulemper for mælkeproducenten ved morgen- versus aftenmalkning.
+
+\vspace*{15\baselineskip}
+
+\textbf{Kilde:} \href{https://cran.r-project.org/package=doBy}{CRAN: doBy-pakken (datasæt \texttt{milkman})}.
+\newpage
+
+
+
+\end{document}
